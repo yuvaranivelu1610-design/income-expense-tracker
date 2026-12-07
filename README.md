@@ -66,3 +66,12 @@ Yuvarani
 
 ## Project Type
 Milestone 1 – Web Development Project
+
+screenshot
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-07 111939" src="https://github.com/user-attachments/assets/7803f26b-5978-4e5c-b196-da316ce8f606" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-07 111540" src="https://github.com/user-attachments/assets/6b2fb32d-562a-4b58-b169-b312277b5148" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-07 111524" src="https://github.com/user-attachments/assets/8c739f5d-7559-4cc3-bd6a-807265707507" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-07 111028" src="https://github.com/user-attachments/assets/a866c9ec-2cc7-45d4-ab4c-ece2a555185c" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-07 111013" src="https://github.com/user-attachments/assets/a46ff513-e1bc-45dd-97c8-046cd1243a80" />
+
